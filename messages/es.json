@@ -1,0 +1,21 @@
+{
+    "Navigation": {
+        "home": "Inicio",
+        "solutions": "Soluciones Hospitality",
+        "services": "Servicios Tecnológicos",
+        "cases": "Casos de éxito",
+        "blog": "Blog",
+        "contact": "Contacto"
+    },
+    "Hero": {
+        "title": "Soluciones Hospitality y servicios tecnológicos",
+        "subtitle": "Elevamos la experiencia del huésped y la eficiencia de su hotel con tecnología de vanguardia.",
+        "ctaDemo": "Solicitar Demo",
+        "ctaQuote": "Cotizar Ahora"
+    },
+    "Stats": {
+        "clients": "Clientes Satisfechos",
+        "years": "Años de Experiencia",
+        "regions": "Regiones"
+    }
+}

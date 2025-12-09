@@ -1,0 +1,21 @@
+{
+    "Navigation": {
+        "home": "Home",
+        "solutions": "Hospitality Solutions",
+        "services": "Tech Services",
+        "cases": "Success Stories",
+        "blog": "Insights",
+        "contact": "Contact"
+    },
+    "Hero": {
+        "title": "Hospitality Solutions and Technology Services",
+        "subtitle": "Elevating guest experience and hotel efficiency with cutting-edge technology.",
+        "ctaDemo": "Request Demo",
+        "ctaQuote": "Get a Quote"
+    },
+    "Stats": {
+        "clients": "Satisfied Clients",
+        "years": "Years of Experience",
+        "regions": "Regions"
+    }
+}
